@@ -24,7 +24,7 @@ If you're working on the code, or adding a new feature, let me (sstteevvee) know
 
 # Details #
 
-[Overview](Overview.md) - Quick overview of how TVRename checks your media library, identifies missing episodes, and then finds those which are missing.
+[Overview](Overview) - Quick overview of how TVRename checks your media library, identifies missing episodes, and then finds those which are missing.
 
 # History #
 
