@@ -1,5 +1,1 @@
-[[UserGuide][User Guide]]
-
-[[Links][Public Website]]
-
 [[Contribution Guide][Contribution Guide]]
