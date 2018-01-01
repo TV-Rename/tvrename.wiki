@@ -1,3 +1,5 @@
-Welcome to the tvrename wiki!
+# Welcome to the tvrename wiki!
 
-This is intended for developer documentation only. The public website is hosted in GitHub Pages
+_The wiki is intended for developer documentation only._
+
+The public website (hosted in GitHub Pages) can be found at http://www.tvrename.com
