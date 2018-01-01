@@ -1,4 +1,4 @@
-# Welcome to the tvrename wiki!
+# Welcome to the TV Rename wiki!
 
 _The wiki is intended for developer documentation only._
 
