@@ -1,1 +1,1 @@
-**TV Rename** - _Manage your TV Shows with ease..._
+**TV Rename** - _Organise your TV Shows with ease..._
