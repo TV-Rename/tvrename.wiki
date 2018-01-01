@@ -2,4 +2,4 @@
 
 _The wiki is intended for developer documentation only._
 
-The public website (hosted in GitHub Pages) can be found at http://www.tvrename.com
+The public website (hosted on GitHub Pages) can be found at http://www.tvrename.com
