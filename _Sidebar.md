@@ -1,4 +1,4 @@
-![TV Rename Logo](http://www.tvrename.com/images/tv-black.png)
+![TV Rename Logo](http://www.tvrename.com/images/tv-animation.gif)
 
 [Home](Home)
 
