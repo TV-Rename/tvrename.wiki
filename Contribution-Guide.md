@@ -1,31 +1,28 @@
-# Tools #
-Development is done with Microsoft Visual Studio 2008, in C#.NET.  It will also compile on other versions of Visual Studio (including Express), as well as Mono.
+# Tools
 
-# Development #
-If you want to add features to TVRename, or fix some bugs, let me know what you want to work on and I'll give you some hints on where to start. Go to the TVRename forums, and make a post there, or add a comment to the relevant issue on the issue tracker here.  I can also be emailed tvrename -at- tvrename.com
+Development is done with [Microsoft Visual Studio 2017](https://www.visualstudio.com/downloads/) in C# using .NET v4.0.
 
-I recommend getting one of the tagged versions from the repository as a starting point.  The main branch will be being checked into fairly frequently if I am working on it.
+We also recommend using [ReSharper](https://www.jetbrains.com/resharper/) although it is not required.
 
-You can then submit patches to me, and I'll merge them in with the official code.  I can also have a look setting it up so you can commit changes directly.
+# Development
 
-# Libraries #
-TVRename uses two libraries, the binaries for which are included in the repository, and referenced by the project:
-  * [SourceGrid](http://www.codeplex.com/sourcegrid)
-  * [DotNetZIP](http://www.codeplex.com/DotNetZip)
+If you want to help by adding features or fixing bugs we are happy to give you some hints on where to start. Make a post on the forums or add a comment to the relevant issue and we will get you started.
 
-# Developer Documentation #
-None yet, sorry.  Feel free to send me questions, and I'll steer you in the right direction.
+Please submit all pull requests to the master branch as per the [contribution guidelines](https://github.com/TV-Rename/tvrename/blob/master/CONTRIBUTING.md).
 
-# Introduction #
+# Dependencies
 
-This "How It Works" page will have a series of links to descriptions of how the code and data structures for TVRename works and fit together.
+TV Rename uses the following dependencies which will be automatically downloaded by Visual Studio from NuGet:
 
-If you're working on the code, or adding a new feature, let me (sstteevvee) know, and I'll put an initial description of how the relevant parts of TVRename work.  Edits and updates by other people are welcome, too!
+* [AlphaFS](http://alphafs.alphaleonis.com/) - Improved file system handling
+* [Json.NET](https://www.newtonsoft.com/json) - JSON manipulation
+* [NLog](http://nlog-project.org/) - Application logging
+* [SourceGrid](https://sourcegrid.codeplex.com/) - Visual grid control
 
-# Details #
+# Details
 
-[Overview](Overview) - Quick overview of how TVRename checks your media library, identifies missing episodes, and then finds those which are missing.
+[[Overview|overview-of-scan-logic]] - Quick overview of how TV Rename checks your media library, identifies missing episodes, and then finds those which are missing.
 
-# History #
+# History
 
-This code was originally written in C++.NET, and was the first .NET program I had worked on.  As a result, some things aren't as well written as they could be, and doesn't take advantage of some of the clever .NET language features I have subsequently learnt about (or were only available in C#).  There aren't many source code comments either, as it was never originally planned to be open-sourced.  The C++ code was then converted to C#, once the bulk of the code had been written.
+> This code was originally written in C++ .NET and was the first .NET program I had worked on. As a result, some things aren't as well written as they could be, and don't take advantage of some of the clever .NET language features I have subsequently learnt about (or were only available in C#). There aren't many source code comments either, as it was never originally planned to be open-sourced. The C++ code was then converted to C#, once the bulk of the code had been written. - @sstteevvee
