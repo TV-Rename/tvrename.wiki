@@ -8,7 +8,7 @@ I note the Releases forum only has V2.3 listed now. This is totally understandab
 * Rationalise the menu system
   * Move "Statistics" out of "Help" into "Tools"
   * Add "About" to the Help Menu
-  * Add "Version Check to the Help Menu
+  * Add "Version Check" to the Help Menu
 * Improve the information on the status bar, maybe include "Working Offline/Online" and "Background download: Disabled"
 * Update Options>Preferences Media Centre - Eden and Frodo are long gone
 * Add "Season folder name" to Options>Preferences Files and Folders like "Specials"
