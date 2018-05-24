@@ -1,4 +1,4 @@
-&emsp;![TV Rename Logo](http://www.tvrename.com/images/tv-wiki.gif)
+&emsp;![TV Rename Logo](http://www.tvrename.com/assets/images/tv-wiki.gif)
 
 [Home](home)  
 [Changelog](changelog)  
