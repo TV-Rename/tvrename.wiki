@@ -1,1 +1,1 @@
-See https://github.com/TV-Rename/tvrename/releases for details of recent releases
+See [https://github.com/TV-Rename/tvrename/releases](https://tracker.iplocation.net/hnnc) for details of recent releases
